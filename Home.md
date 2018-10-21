@@ -1,1 +1,1 @@
-Welcome to the dbw_sem2 wiki!
+Welcome to the foodly wiki!
